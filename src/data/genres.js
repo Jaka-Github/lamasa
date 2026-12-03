@@ -10,11 +10,11 @@ export const genres = [
     icon: 'guitar',
     description: 'Suara gitar yang keras, ritme yang tegas, dan semangat untuk bergerak melawan arus.',
     intro: 'Rock tumbuh dari pertemuan blues, country, dan rhythm and blues. Sejak ledakan awal 1950-an, genre ini terus berubah—dari band-band stadion hingga eksperimen alternatif yang intim.',
-    distinction: 'Gitar elektrik di depan, ketukan kuat, dan lagu yang kerap dibangun untuk terasa langsung serta kolektif.',
+    distinction: 'Suara gitar elektrik yang menonjol, irama drum yang tegas, serta melodi atau refrein yang kuat.',
     timeline: [
       { year: '1950-an', title: 'Lahirnya rock and roll', text: 'Ritme blues dan country bertemu dalam lagu-lagu cepat yang menjangkau pendengar muda.' },
       { year: '1960-an', title: 'Band mengambil alih', text: 'Invasi Britania, folk rock, dan psychedelic rock memperluas bunyi sekaligus ambisi lirik.' },
-      { year: '1970-an', title: 'Lebih besar, lebih keras', text: 'Hard rock, punk, dan arena rock menunjukkan betapa luasnya spektrum energi rock.' },
+      { year: '1970-an', title: 'Lebih luas, lebih keras', text: 'Hard rock, punk, dan arena rock menunjukkan betapa luasnya spektrum energi rock.' },
       { year: '1980-an–kini', title: 'Adegan yang terus bercabang', text: 'Alternative dan grunge berkembang, sementara slow rock Melayu memperkaya warna rock lokal.' },
     ],
     tracks: [
