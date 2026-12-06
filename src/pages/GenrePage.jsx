@@ -108,14 +108,14 @@ function GenrePage({ genre }) {
         </div>
         <div className="story-quote relative min-h-42.5 border-l border-[color-mix(in_srgb,var(--genre-accent)_45%,var(--color-line))] pl-5.25 pt-5.75 max-[900px]:col-start-2 max-[600px]:col-start-1 max-[600px]:min-h-0 max-[600px]:pt-4.5">
           <span className="absolute left-4.25 -top-2 -mb-8 -translate-y-2 font-editorial text-[51px] text-(--genre-accent) opacity-60">“</span>
-          <p className="relative z-1 mb-2 font-editorial text-[17px] italic leading-[1.55] text-[#4a4942]">{genre.distinction}</p>
+          <p className="relative z-1 mb-2 clash-display-regular-plus tracking-normal text-[13px] sm:text-[17px] leading-[1.55] text-[#4a4942]">{genre.distinction}</p>
           <span className="eyebrow text-(--genre-accent) font-semibold">YANG MEMBUATNYA BERBEDA</span>
         </div>
       </section>
 
       <section className="page-shell pb-21.5 pt-18.75 max-[600px]:pb-15 max-[600px]:pt-13.5">
         <div className="mb-10.5 flex items-end justify-between gap-8.75 max-[600px]:mb-7.25 max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-3.75">
-          <div><span className="section-index text-(--genre-accent) max-[600px]:text-[10px]">02 / GARIS WAKTU</span><h2 className="mb-0 mt-4.25 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:mt-2.75 max-[600px]:text-[38px]">Terus <span className="serif-italic text-(--genre-accent)">berubah.</span></h2></div>
+          <div><span className="section-index text-(--genre-accent) max-[600px]:text-[10px]">02 / GARIS WAKTU</span><h2 className="mb-0 mt-4.25 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:mt-2.75 max-[600px]:text-[38px]">Terus <span className="clash-display-regular-plus text-(--genre-accent)">berubah.</span></h2></div>
           <p className="mb-1.25 max-w-78.75 text-xs leading-[1.8] text-[#85847c] md:text-[13px] max-[600px]:mb-0 max-[600px]:max-w-87.5 max-[600px]:text-[13px]">Sebuah sketsa perjalanan, bukan garis yang lurus. Tiap era saling meninggalkan jejak.</p>
         </div>
         <div className="ml-2.5 max-[600px]:ml-1">
@@ -134,7 +134,7 @@ function GenrePage({ genre }) {
 
       <section className="page-shell border-t border-line pb-22 pt-19 max-[600px]:pb-15 max-[600px]:pt-13.5">
         <div className="mb-10.5 flex items-end justify-between gap-8.75 max-[600px]:mb-7.25 max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-3.75">
-          <div><span className="section-index text-(--genre-accent) max-[600px]:text-[10px]">03 / SUB GENRE</span><h2 className="mb-0 mt-4.25 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:mt-2.75 max-[600px]:text-4xl">Satu akar,<br /><span className="serif-italic text-(--genre-accent)">banyak arah.</span></h2></div>
+          <div><span className="section-index text-(--genre-accent) max-[600px]:text-[10px]">03 / SUB GENRE</span><h2 className="mb-0 mt-4.25 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:mt-2.75 max-[600px]:text-4xl">Satu akar,<br /><span className="clash-display-regular-plus text-(--genre-accent)">banyak arah.</span></h2></div>
           <p className="mb-1.25 max-w-78.75 text-xs leading-[1.8] text-[#85847c] md:text-[13px] max-[600px]:mb-0 max-[600px]:max-w-87.5 max-[600px]:text-[11px]">Subgenre saling tumpang tindih dan terus berevolusi. Berikut adalah jalur untuk mengenal <span className="font-semibold">{genre.name}</span> lebih dekat.</p>
         </div>
         <div className="subgenre-grid grid grid-cols-4 gap-3.5  perspective-[1000px] max-[900px]:grid-cols-2 max-[600px]:gap-2.5">
@@ -147,7 +147,7 @@ function GenrePage({ genre }) {
       <section className="listening-section page-shell grid grid-cols-[.72fr_1.5fr] gap-17.5 border-t border-line pb-20.75 pt-19 max-[900px]:grid-cols-[.7fr_1.3fr] max-[900px]:gap-8.75 max-[600px]:grid-cols-1 max-[600px]:gap-6 max-[600px]:pb-14.5 max-[600px]:pt-13.75">
         <div>
           <span className="section-index text-(--genre-accent) max-[600px]:text-[10px]">04 / PLAY THE MUSIC</span>
-          <h2 className="mb-0 mt-3.75 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:text-[38px]">Mulai dari <span className="serif-italic">sini.</span></h2>
+          <h2 className="mb-0 mt-3.75 text-[43px] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:text-[38px]">Mulai dari <span className="clash-display-regular-plus">sini.</span></h2>
           <p className="mt-3.75 max-w-78.75 text-[11px] leading-[1.8] text-[#85847c] md:text-[13px] max-[600px]:mt-2.5 max-[600px]:text-[13px]">Tiga rekaman sebagai teman perjalanan. Dengarkan bagaimana kisah tadi mengambil bentuk.</p>
         </div>
         <div className="border-t border-[color-mix(in_srgb,var(--genre-accent)_24%,var(--color-line))]">
@@ -161,7 +161,7 @@ function GenrePage({ genre }) {
             </article>
           ))}
         </div>
-        <span className="col-start-2 -mt-13 text-[9px] text-[#9b9990] md:text-xs max-[600px]:col-start-1 max-[600px]:-mt-3.75 max-[600px]:text-[11px]">Cari judul-judul ini di layanan musik favoritmu.</span>
+        <span className="col-start-2 -mt-13 text-[10px] text-[#9b9990] md:text-xs max-[900px]:-mt-3 max-[600px]:col-start-1 max-[600px]:text-[11px]">Cari judul-judul ini di layanan musik favoritmu.</span>
       </section>
 
       <section className="genre-sources page-shell flex items-center gap-5 border-t border-line py-5.5 max-[600px]:items-start max-[600px]:flex-col max-[600px]:gap-2.75">

@@ -1,6 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&family=Poppins:ital,wght@0,600;1,600&display=swap');
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Clash Display";
+  src: url("./assets/fonts/ClashDisplay-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+}
+
 @theme {
   --font-sans: "DM Sans", "Segoe UI", sans-serif;
   --font-mono: "DM Mono", Consolas, monospace;
@@ -50,9 +58,10 @@
   }
 }
 
-@utility serif-italic {
-  font-family: var(--font-editorial);
-  font-weight: 500;
+@utility clash-display-regular-plus {
+  font-family: "Clash Display", sans-serif;
+  font-weight: 450;
+  font-style: normal;
   letter-spacing: -.06em;
 }
 
