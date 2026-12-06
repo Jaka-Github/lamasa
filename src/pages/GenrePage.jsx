@@ -124,7 +124,7 @@ function GenrePage({ genre }) {
               <span className="absolute -left-1 top-1.25 size-1.75 rounded-full bg-(--genre-accent)" />
               <div className="font-mono text-[10px] text-(--genre-accent) md:text-[13px] max-[600px]:text-[12px]">{moment.year}</div>
               <div>
-                <h3 className="mb-1 mt-1.25 text-[17px] font-medium tracking-[-.03em] text-ink max-[600px]:text-[18px]">{moment.title}</h3>
+                <h3 className="mb-1 mt-1.25 text-[17px] font-medium tracking-[-.03em] text-ink max-[600px]:text-[16px]">{moment.title}</h3>
                 <p className="max-w-142.5 text-[11px] leading-[1.75] text-[#85847c] md:text-[13px] max-[600px]:text-[12px]">{moment.text}</p>
               </div>
             </article>
