@@ -107,8 +107,8 @@ function GenrePage({ genre }) {
           <p className="mt-4.25 max-w-122.5 text-[13px] leading-[1.85] text-muted max-[600px]:text-xs">{genre.intro}</p>
         </div>
         <div className="story-quote relative min-h-42.5 border-l border-[color-mix(in_srgb,var(--genre-accent)_45%,var(--color-line))] pl-5.25 pt-5.75 max-[900px]:col-start-2 max-[600px]:col-start-1 max-[600px]:min-h-0 max-[600px]:pt-4.5">
-          <span className="absolute left-4.25 -top-2 -mb-8 -translate-y-2 font-editorial text-[51px] text-(--genre-accent) opacity-60">“</span>
-          <p className="relative z-1 mb-2 clash-display-regular-plus tracking-normal text-[13px] sm:text-[17px] leading-[1.55] text-[#4a4942]">{genre.distinction}</p>
+          <span className="absolute left-4.25 -top-3 -translate-y-2 font-editorial text-[51px] text-(--genre-accent) opacity-60">“</span>
+          <p className="relative z-1 mb-2 font-sans font-normal italic tracking-normal text-[13px] leading-[1.55] text-ink sm:text-[14px]">{genre.distinction}</p>
           <span className="eyebrow text-(--genre-accent) font-semibold">YANG MEMBUATNYA BERBEDA</span>
         </div>
       </section>
