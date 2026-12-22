@@ -6,10 +6,15 @@ import GenreArtwork from './GenreArtwork'
 function GenreCard({ genre, index }) {
   return (
     <Link className="genre-card group block min-w-0" to={`/genre/${genre.slug}`} style={{ '--card-accent': genre.accent, '--genre-pale': genre.pale }}>
-      <div className="relative flex-col justify-start item-start mb-2 pl-1 sm:pl-4">
-        <span className="eyebrow md:text-xs max-[600px]:text-[9px]">{genre.era}</span>
-        <h3 className="mb-1.25 mt-1.75 text-[21px] font-medium tracking-[-.04em] text-ink max-[600px]:text-[19px]">{genre.name}</h3>
-        <span className="absolute bottom-3.25 right-3.25 z-2 grid size-7.25 place-items-center rounded-full border border-[color-mix(in_srgb,var(--card-accent)_20%,transparent)] bg-[rgba(248,247,243,.56)] text-(--card-accent) transition-all group-hover:rotate-45 group-hover:bg-(--card-accent) group-hover:text-white max-[600px]:bottom-2 max-[600px]:right-2 max-[600px]:size-6.25"><ArrowUpRight size={17} /></span>
+      <div className="flex justify-between items-start mb-2 pl-1 sm:pl-4">
+        <div className="flex flex-col items-start">
+          <span className="eyebrow md:text-xs max-[600px]:text-[9px]">{genre.era}</span>
+          <h3 className="mb-1.25 mt-1.75 text-[21px] font-medium tracking-[-.04em] text-ink max-[600px]:text-[19px]">{genre.name}</h3>
+        </div>
+        <span className="grid size-7.25 shrink-0 place-items-center rounded-full border border-[color-mix(in_srgb,var(--card-accent)_20%,transparent)] bg-[rgba(248,247,243,.56)] text-(--card-accent) transition-all group-hover:rotate-45 
+          group-hover:bg-(--card-accent) group-hover:text-white max-[600px]:bottom-2 max-[600px]:right-2 max-[600px]:size-6.25">
+          <ArrowUpRight size={17} />
+        </span>
       </div>
       <div className="relative h-57.25 overflow-hidden bg-(--genre-pale) max-[900px]:h-47.5 max-[600px]:h-36.25">
         <GenreArtwork className="transition-transform duration-550 group-hover:scale-[1.045]" genre={genre} />
