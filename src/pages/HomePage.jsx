@@ -74,14 +74,14 @@ function HomePage() {
       </section>
 
       <section className="page-shell pb-29.25 pt-24.75 max-[600px]:pb-19.25 max-[600px]:pt-17.5" id="genres">
-        <div className="mb-10.25 flex items-end justify-between gap-10 max-[600px]:mb-7.25 max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-3.75">
+        <div className="mb-14.25 flex items-end justify-between gap-10 max-[600px]:mb-7.25 max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-3.75">
           <div>
             <span className="eyebrow max-[600px]:text-[10px]">PILIH JALUR DENGARMU</span>
             <h2 className="mb-0 mt-4.25 text-[clamp(35px,4vw,48px)] font-medium leading-[1.08] tracking-[-.065em] text-ink max-[600px]:mt-2.75 max-[600px]:text-[38px]">Enam genre,<br /><span className="clash-display-regular-plus">tak terhitung</span> kemungkinan.</h2>
           </div>
           <p className="mb-1.25 max-w-78.75 text-xs leading-[1.8] text-[#85847c] md:text-[13px] max-[600px]:mb-0 max-[600px]:max-w-87.5 max-[600px]:text-[13px]">Mulai dari satu genre, ikuti cabangnya, dan temukan bagaimana satu suara memengaruhi suara yang lain.</p>
         </div>
-        <div className="genre-grid grid grid-cols-3 gap-x-6 gap-y-7.25 max-[600px]:grid-cols-2 max-[600px]:gap-x-3.25 max-[600px]:gap-y-6">
+        <div className="genre-grid grid grid-cols-3 gap-x-6 gap-y-14 max-[600px]:grid-cols-2 max-[600px]:gap-x-3.25 max-[600px]:gap-y-6">
           {genres.map((genre, index) => (
             <GenreCard key={genre.slug} genre={genre} index={index} />
           ))}
