@@ -197,9 +197,10 @@
   right: 7%;
   bottom: 7%;
   color: color-mix(in srgb, var(--genre-accent) 43%, transparent);
-  font-family: var(--font-editorial);
+  font-family: "Clash Display", sans-serif;
   font-size: 23px;
-  font-style: italic;
+  font-style: normal;
+  font-weight: 450;
 }
 
 .subgenre-card {

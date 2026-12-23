@@ -24,7 +24,7 @@ function GenreArtwork({ genre, className = '' }) {
       <span className="art-spark art-spark--one" />
       <span className="art-spark art-spark--two" />
       <div className="art-center">
-        <Instrument strokeWidth={1.05} />
+        <Instrument strokeWidth={1.1} />
       </div>
       <span className="art-index">{genre.name.slice(0, 2).toUpperCase()}</span>
     </div>
